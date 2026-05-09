@@ -45,3 +45,5 @@ htmlcov/
 # SQLite
 *.db
 *.sqlite3
+
+reports/
